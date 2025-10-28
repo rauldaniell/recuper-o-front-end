@@ -1,0 +1,71 @@
+:root {
+    --spfc-red: #C8102E;
+    --spfc-black: #000000;
+    --spfc-white: #FFFFFF;
+}
+body {
+    background-color: var(--spfc-white);
+    color: var(--spfc-black);
+    line-height: 1.6;
+}
+header {
+    background-color: var(--spfc-black);
+    color: var(--spfc-white);
+    padding: 20px;
+    text-align: center;
+}
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+nav a:hover {
+    color: var(--spfc-red);
+}
+main {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+h1, h2 {
+    color: var(--spfc-red);
+}
+.product-card {
+    background-color: var(--spfc-white);
+    border: 2px solid var(--spfc-black);
+    padding: 20px;
+    margin: 10px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.product-card:hover {
+    transform: scale(1.05);
+}
+.btn {
+    background-color: var(--spfc-red);
+    color: var(--spfc-white);
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+.btn:hover {
+    background-color: var(--spfc-black);
+}
+form {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: var(--spfc-white);
+    padding: 20px;
+    border: 2px solid var(--spfc-black);
+}
+footer {
+    background-color: var(--spfc-black);
+    color: var(--spfc-white);
+    text-align: center;
+    padding: 20px;
+}
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+    }
+}
